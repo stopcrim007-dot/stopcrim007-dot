@@ -1,6 +1,6 @@
 ### Hi! 👋 I'm stopcrim007-dot
 
-**[English](#hi--im-stopcrim007-dot)** · **[Русский](#привет--я--stopcrim007-dot)**
+**[English](#user-content-hi--im-stopcrim007-dot)** · **[Русский](#user-content-привет--я--stopcrim007-dot)**
 
 **Systems & AI Infrastructure Engineer** focused on local LLM inference on non-standard hardware, Linux automation, and resilient self-hosted networking.
 
