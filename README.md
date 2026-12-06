@@ -1,4 +1,6 @@
-### Hi! 👋 I'm stopcrim007-dot (`EN` | `RU`)
+### Hi! 👋 I'm stopcrim007-dot
+
+**[English](#hi--im-stopcrim007-dot)** · **[Русский](#привет--я--stopcrim007-dot)**
 
 **Systems & AI Infrastructure Engineer** focused on local LLM inference on non-standard hardware, Linux automation, and resilient self-hosted networking.
 
@@ -34,5 +36,10 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 - **Парсинг и системы мгновенного мониторинга** — асинхронные сервисы (`FastAPI`, `SQLite WAL`, `Playwright`, `Next.js PWA`) с обходом антиботов/PoW, экономией прокси-трафика и нативными Web Push уведомлениями.
 
 ---
+
+#### 📬 Contacts for R&D & Infrastructure / Контакты для R&D и инфраструктуры
+
+- **Telegram:** `@TELEGRAM_PLACEHOLDER`
+- **Email:** `EMAIL_PLACEHOLDER`
 
 *Open to interesting R&D projects, local LLM deployments, and infrastructure automation. Feel free to star ⭐ a repo or open an Issue!*
