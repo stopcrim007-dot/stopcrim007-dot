@@ -39,7 +39,7 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 
 #### 📬 Contacts for R&D & Infrastructure / Контакты для R&D и инфраструктуры
 
-- **Telegram:** `@TELEGRAM_PLACEHOLDER`
-- **Email:** `EMAIL_PLACEHOLDER`
+- **Telegram:** [@aurora_devbot](https://t.me/aurora_devbot)
+- **Email:** [info@radarlot.ru](mailto:info@radarlot.ru)
 
 *Open to interesting R&D projects, local LLM deployments, and infrastructure automation. Feel free to star ⭐ a repo or open an Issue!*
