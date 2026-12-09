@@ -1,3 +1,5 @@
+[![Aurora · Dev & R&D](assets/aurora_banner.png)](https://t.me/aurora_devbot)
+
 ### Hi! 👋 I'm stopcrim007-dot
 
 **[English](#user-content-hi--im-stopcrim007-dot)** · **[Русский](#user-content-привет--я--stopcrim007-dot)**
