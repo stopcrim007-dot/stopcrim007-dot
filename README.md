@@ -15,13 +15,19 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 - **Local AI on Legacy AMD Hardware (`gfx906` / Vega 20)** — compiling inference engines from source (`Strata`, `ROCm 6.0.2` via `Distrobox`), writing C++/HIP compatibility patches, and running **Qwen4-35B-A3B** (100% resident in 32 GB HBM2, **63–85 tok/s** decode, 131K context) with native MTP and GPU vision.
 - **Resilient Network Infrastructure** — idempotent, one-command deployment scripts for multi-stack self-hosted gateways (`Xray VLESS + REALITY`, `Hysteria 2`, `Cloudflare Tunnel` failover) with zero-lockout firewall automation.
 - **High-Efficiency Web Monitoring & Data Acquisition** — async Python (`FastAPI`, `SQLite WAL`, `Playwright`) + `Next.js PWA` services with anti-bot/PoW handling, stream-cut traffic optimization, and direct Web Push delivery.
+- **Production Telegram Gateways & Live Node Telemetry ([Aurora · Dev & R&D](https://t.me/aurora_devbot))** — single-loop async Python 3.12 (`aiogram 3`, `aiohttp`, `SQLite WAL`, `pydantic v2`) B2B gateway with hardened `systemd` sandboxing (`MemoryMax=160M`), SSH-tunneled GPU station heartbeats (`rocm-smi` / Strata health), and 122 `pytest` + strict `mypy` checks.
+
+#### 🤝 Open-Source Contributions & Upstream Impact
+
+- **[Strata Manager — Official Community Device Guide (PR #279)](https://github.com/hongfaqiu/strata-manager/pull/279):** Authored the reference bilingual runbook ([EN](https://strata-manager.cosfoc.com/docs/community-gfx906.en) / [ZH](https://strata-manager.cosfoc.com/docs/community-gfx906)) for running **Qwen4-35B-A3B** (Native MTP + GPU Vision) on dual **AMD Instinct MI50 (gfx906)** accelerators.
+- **Product & Runtime Improvements ([PR #282](https://github.com/hongfaqiu/strata-manager/pull/282), [PR #283](https://github.com/hongfaqiu/strata-manager/pull/283)):** Localized 8 runtime/wrapper edge cases during 150-cycle benchmarking, directly driving upstream UI fixes for Qwen4 drafting controls and low-bit quantization catalog support (`IQ2_S` / `IQ3_XXS`).
 
 #### 🛠 Primary Lab & Stack
 
 - **Hardware:** Dual AMD Radeon Pro VII / Instinct MI50 (`gfx906`, 32 GB HBM2), 64 GB RAM
 - **OS & Containers:** Ubuntu 26.04 LTS, Debian VPS, Podman, Distrobox (`ROCm 6.0.2`)
 - **Inference & Agents:** Strata (custom HIP build), Strata Manager, Hermes Agent / Desktop
-- **Backend & Network:** Python (`FastAPI`, `asyncio`, `SQLite`), Bash, Caddy, Xray, Hysteria 2
+- **Backend & Network:** Python 3.12 (`aiogram 3`, `aiohttp`, `FastAPI`, `SQLite WAL`, `pydantic v2`), `systemd` hardening, Bash, Caddy, Xray, Hysteria 2
 
 ---
 
@@ -36,6 +42,12 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 - **Локальный ИИ на картах AMD (`gfx906` / Vega 20)** — сборка движков инференса из исходников (`Strata`, `ROCm 6.0.2` в `Distrobox`), C++/HIP-патчи совместимости и запуск **Qwen4-35B-A3B** (100% экспертов в 32 ГБ HBM2, **63–85 tok/s**, контекст 131K) с нативным MTP и GPU-зрением.
 - **Отказоустойчивая сетевая инфраструктура** — идемпотентные one-command скрипты для развёртывания многоконтурных шлюзов (`Xray VLESS + REALITY`, `Hysteria 2`, резервный канал через `Cloudflare Tunnel`) с безопасной настройкой UFW.
 - **Парсинг и системы мгновенного мониторинга** — асинхронные сервисы (`FastAPI`, `SQLite WAL`, `Playwright`, `Next.js PWA`) с обходом антиботов/PoW, экономией прокси-трафика и нативными Web Push уведомлениями.
+- **Продакшн Telegram-шлюзы и живая телеметрия GPU-ноды ([Aurora · Dev & R&D](https://t.me/aurora_devbot))** — однопроцессный асинхронный B2B-шлюз на Python 3.12 (`aiogram 3`, `aiohttp`, `SQLite WAL`, `pydantic v2`) с жёсткой `systemd`-изоляцией (`MemoryMax=160M`), приёмом heartbeat-телеметрии с GPU-станции через SSH-туннель и покрытием в 122 теста (`pytest` + strict `mypy`).
+
+#### 🤝 Вклад в Open-Source и влияние на продукты
+
+- **[Strata Manager — Официальный гайд сообщества (PR #279)](https://github.com/hongfaqiu/strata-manager/pull/279):** Автор эталонного двуязычного руководства ([EN](https://strata-manager.cosfoc.com/docs/community-gfx906.en) / [ZH](https://strata-manager.cosfoc.com/docs/community-gfx906)) по запуску **Qwen4-35B-A3B** (Native MTP + GPU Vision) на связке из двух ускорителей **AMD Instinct MI50 (gfx906)**.
+- **Улучшения кодовой базы ([PR #282](https://github.com/hongfaqiu/strata-manager/pull/282), [PR #283](https://github.com/hongfaqiu/strata-manager/pull/283)):** По итогам бенчмаркинга (150 циклов генерации) локализовал 8 ограничений рантайма и обвязки, что легло в основу обновлений UI для управления спекулятивным декодированием Qwen4 и поддержки низкобитных квантований (`IQ2_S` / `IQ3_XXS`).
 
 ---
 
@@ -44,4 +56,6 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 [![Telegram](https://img.shields.io/badge/Telegram-%40aurora_devbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aurora_devbot)
 [![Email](https://img.shields.io/badge/Email-info%40radarlot.ru-EA4335?style=for-the-badge)](mailto:info@radarlot.ru)
 
-*Open to interesting R&D projects, local LLM deployments, and infrastructure automation. Feel free to star ⭐ a repo or open an Issue!*
+*Check live telemetry (temperatures, HBM2, tok/s) of my dual-MI50 GPU station or submit an R&D / infrastructure inquiry via [@aurora_devbot](https://t.me/aurora_devbot).*
+
+*Посмотреть живую телеметрию (температуры, HBM2, tok/s) моей GPU-станции на двух MI50 или оставить заявку на R&D и разработку можно через [@aurora_devbot](https://t.me/aurora_devbot).*
