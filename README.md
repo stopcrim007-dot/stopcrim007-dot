@@ -15,7 +15,7 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 - **Local AI on Legacy AMD Hardware (`gfx906` / Vega 20)** — compiling inference engines from source (`Strata`, `ROCm 6.0.2` via `Distrobox`), writing C++/HIP compatibility patches, and running **Qwen4-35B-A3B** (100% resident in 32 GB HBM2, **63–85 tok/s** decode, 131K context) with native MTP and GPU vision.
 - **Resilient Network Infrastructure** — idempotent, one-command deployment scripts for multi-stack self-hosted gateways (`Xray VLESS + REALITY`, `Hysteria 2`, `Cloudflare Tunnel` failover) with zero-lockout firewall automation.
 - **High-Efficiency Web Monitoring & Data Acquisition** — async Python (`FastAPI`, `SQLite WAL`, `Playwright`) + `Next.js PWA` services with anti-bot/PoW handling, stream-cut traffic optimization, and direct Web Push delivery.
-- **Production Telegram Gateways & Live Node Telemetry ([Aurora · Dev & R&D](https://t.me/aurora_devbot))** — single-loop async Python 3.12 (`aiogram 3`, `aiohttp`, `SQLite WAL`, `pydantic v2`) B2B gateway with hardened `systemd` sandboxing (`MemoryMax=160M`), SSH-tunneled GPU station heartbeats (`rocm-smi` / Strata health), and 122 `pytest` + strict `mypy` checks.
+- **Production Telegram Gateways & Live Node Telemetry ([Aurora · Dev & R&D](https://t.me/aurora_devbot))** — single-loop async Python 3.12 (`aiogram 3`, `aiohttp`, `SQLite WAL`, `pydantic v2`) B2B gateway with hardened `systemd` sandboxing (`MemoryMax=160M`), SSH-tunneled GPU station heartbeats (`rocm-smi` / Strata health), and 122 `pytest` + strict `mypy` checks. Open-source template: [aurora-gateway-oss](https://github.com/stopcrim007-dot/aurora-gateway-oss).
 
 #### 🤝 Open-Source Contributions & Upstream Impact
 
@@ -42,7 +42,7 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 - **Локальный ИИ на картах AMD (`gfx906` / Vega 20)** — сборка движков инференса из исходников (`Strata`, `ROCm 6.0.2` в `Distrobox`), C++/HIP-патчи совместимости и запуск **Qwen4-35B-A3B** (100% экспертов в 32 ГБ HBM2, **63–85 tok/s**, контекст 131K) с нативным MTP и GPU-зрением.
 - **Отказоустойчивая сетевая инфраструктура** — идемпотентные one-command скрипты для развёртывания многоконтурных шлюзов (`Xray VLESS + REALITY`, `Hysteria 2`, резервный канал через `Cloudflare Tunnel`) с безопасной настройкой UFW.
 - **Парсинг и системы мгновенного мониторинга** — асинхронные сервисы (`FastAPI`, `SQLite WAL`, `Playwright`, `Next.js PWA`) с обходом антиботов/PoW, экономией прокси-трафика и нативными Web Push уведомлениями.
-- **Продакшн Telegram-шлюзы и живая телеметрия GPU-ноды ([Aurora · Dev & R&D](https://t.me/aurora_devbot))** — однопроцессный асинхронный B2B-шлюз на Python 3.12 (`aiogram 3`, `aiohttp`, `SQLite WAL`, `pydantic v2`) с жёсткой `systemd`-изоляцией (`MemoryMax=160M`), приёмом heartbeat-телеметрии с GPU-станции через SSH-туннель и покрытием в 122 теста (`pytest` + strict `mypy`).
+- **Продакшн Telegram-шлюзы и живая телеметрия GPU-ноды ([Aurora · Dev & R&D](https://t.me/aurora_devbot))** — однопроцессный асинхронный B2B-шлюз на Python 3.12 (`aiogram 3`, `aiohttp`, `SQLite WAL`, `pydantic v2`) с жёсткой `systemd`-изоляцией (`MemoryMax=160M`), приёмом heartbeat-телеметрии с GPU-станции через SSH-туннель и покрытием в 122 теста (`pytest` + strict `mypy`). Открытый шаблон: [aurora-gateway-oss](https://github.com/stopcrim007-dot/aurora-gateway-oss).
 
 #### 🤝 Вклад в Open-Source и влияние на продукты
 
