@@ -21,6 +21,7 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 
 - **[Strata Manager — Official Community Device Guide (PR #279)](https://github.com/hongfaqiu/strata-manager/pull/279):** Authored the reference bilingual runbook ([EN](https://strata-manager.cosfoc.com/docs/community-gfx906.en) / [ZH](https://strata-manager.cosfoc.com/docs/community-gfx906)) for running **Qwen4-35B-A3B** (Native MTP + GPU Vision) on dual **AMD Instinct MI50 (gfx906)** accelerators.
 - **Product & Runtime Improvements ([PR #282](https://github.com/hongfaqiu/strata-manager/pull/282), [PR #283](https://github.com/hongfaqiu/strata-manager/pull/283)):** Localized 8 runtime/wrapper edge cases during 150-cycle benchmarking, directly driving upstream UI fixes for Qwen4 drafting controls and low-bit quantization catalog support (`IQ2_S` / `IQ3_XXS`).
+- **Technical Writing & Reproducible Benchmarks (Habr):** Published a two-part engineering series on local LLM inference on dual **AMD Instinct MI50 (gfx906)** — [Part 1 (Strata, ROCm 6.0.2, 131K context)](https://habr.com/ru/articles/1118624/) (21K+ views) and [Part 2 (wave64 R=2 tuning, 256K HBM2, Ruby 2.1.3 @ 137–148 tok/s, 1M context)](https://habr.com/ru/articles/1122692/) — backed by open benchmark harnesses and raw logs.
 - **Open Reproducible Benchmark Matrix:** published `bench-gfx906-matrix.py` — cold measurements (`cached_tokens == 0`), P50/P95 over 5 runs, `rocm-smi` power profiling — for head-to-head engine comparison (**Strata** vs **Ruby 2.1.3**) on `gfx906`.
 
 #### 🛠 Primary Lab & Stack
@@ -49,6 +50,7 @@ I build production-tested tools and runbooks using **AI-assisted engineering**: 
 
 - **[Strata Manager — Официальный гайд сообщества (PR #279)](https://github.com/hongfaqiu/strata-manager/pull/279):** Автор эталонного двуязычного руководства ([EN](https://strata-manager.cosfoc.com/docs/community-gfx906.en) / [ZH](https://strata-manager.cosfoc.com/docs/community-gfx906)) по запуску **Qwen4-35B-A3B** (Native MTP + GPU Vision) на связке из двух ускорителей **AMD Instinct MI50 (gfx906)**.
 - **Улучшения кодовой базы ([PR #282](https://github.com/hongfaqiu/strata-manager/pull/282), [PR #283](https://github.com/hongfaqiu/strata-manager/pull/283)):** По итогам бенчмаркинга (150 циклов генерации) локализовал 8 ограничений рантайма и обвязки, что легло в основу обновлений UI для управления спекулятивным декодированием Qwen4 и поддержки низкобитных квантований (`IQ2_S` / `IQ3_XXS`).
+- **Технические публикации и воспроизводимые бенчмарки (Хабр):** Автор цикла статей о локальном инференсе LLM на двух **AMD Instinct MI50 (gfx906)** — [Часть 1 (Strata, ROCm 6.0.2, контекст 131K)](https://habr.com/ru/articles/1118624/) (21K+ просмотров) и [Часть 2 (тюнинг wave64 R=2, 256K в HBM2, Ruby 2.1.3 @ 137–148 ток/с, контекст 1M)](https://habr.com/ru/articles/1122692/) — с открытым кодом замеров и сырыми логами.
 - **Открытая воспроизводимая матрица бенчмарков:** опубликован `bench-gfx906-matrix.py` — холодные замеры (`cached_tokens == 0`), P50/P95 по 5 прогонам, энергопрофиль `rocm-smi` — для прямого сравнения движков (**Strata** и **Ruby 2.1.3**) на `gfx906`.
 
 ---
